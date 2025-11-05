@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fafafa;
+    color: #262626;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 935px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.phone-mockup {
+    display: none;
+    margin-right: 32px;
+}
+
+.phone-image {
+    width: 454px;
+    height: 618px;
+    background-image: url('https://www.instagram.com/static/images/homepage/screenshots/screenshot1.png/fdfe239b7c9f.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.login-container {
+    max-width: 350px;
+    width: 100%;
+}
+
+.login-box {
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 40px 40px 20px;
+    margin-bottom: 10px;
+}
+
+.instagram-logo {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.instagram-logo h1 {
+    font-family: 'Billabong', 'Brush Script MT', cursive;
+    font-size: 51px;
+    font-weight: 400;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 1px;
+}
+
+.input-group {
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 9px 8px 7px;
+    font-size: 12px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    background-color: #fafafa;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #a8a8a8;
+    background-color: #ffffff;
+}
+
+.input-group input::placeholder {
+    color: #8e8e8e;
+    font-size: 12px;
+}
+
+.login-button {
+    width: 100%;
+    padding: 7px 16px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+    background-color: #0095f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #1877f2;
+}
+
+.login-button:active {
+    opacity: 0.7;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.divider-line {
+    flex: 1;
+    height: 1px;
+    background-color: #dbdbdb;
+}
+
+.divider-text {
+    padding: 0 18px;
+    color: #8e8e8e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.facebook-login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    color: #385185;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.facebook-login:hover {
+    opacity: 0.7;
+}
+
+.fb-icon {
+    margin-right: 8px;
+}
+
+.forgot-password {
+    display: block;
+    text-align: center;
+    font-size: 12px;
+    color: #00376b;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.signup-box {
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 25px 40px;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.signup-box a {
+    color: #0095f6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-box a:hover {
+    text-decoration: underline;
+}
+
+.get-app {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.get-app p {
+    font-size: 14px;
+    margin-bottom: 16px;
+    color: #262626;
+}
+
+.app-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.app-buttons a {
+    display: block;
+}
+
+.app-buttons img {
+    height: 40px;
+}
+
+footer {
+    background-color: #fafafa;
+    padding: 24px 0;
+    margin-top: auto;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding: 0 20px;
+}
+
+.footer-links a {
+    color: #8e8e8e;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    color: #8e8e8e;
+    font-size: 12px;
+}
+
+.language-selector {
+    background-color: transparent;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #8e8e8e;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (min-width: 876px) {
+    .phone-mockup {
+        display: block;
+    }
+}
+
+@media (max-width: 450px) {
+    .login-box {
+        border: none;
+        background-color: transparent;
+        padding: 40px 20px 20px;
+    }
+    
+    .signup-box {
+        border: none;
+        background-color: transparent;
+    }
+    
+    .container {
+        padding: 20px;
+    }
+}
+
+/* Animation for smooth transitions */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-box {
+    animation: fadeIn 0.3s ease-in;
+}
