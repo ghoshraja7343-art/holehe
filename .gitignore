@@ -9,3 +9,9 @@ test_module.py
 build/
 dist/
 .python-version
+
+# Instagram Bot files
+config.py
+*.session
+*.json.checkpoint
+get-pip.py
